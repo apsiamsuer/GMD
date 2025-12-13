@@ -1,0 +1,510 @@
+2024-08-03 07:04:08.038 ---  *** Starting program geogrid.exe ***
+2024-08-03 07:04:08.064 --- Using the following namelist variables:
+2024-08-03 07:04:08.064 --- &SHARE
+2024-08-03 07:04:08.064 ---   WRF_CORE         = ARW
+2024-08-03 07:04:08.064 ---   MAX_DOM          = 2
+2024-08-03 07:04:08.064 ---   START_YEAR       = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   START_MONTH      = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   START_DAY        = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   START_HOUR       = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   START_MINUTE     = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   START_SECOND     = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   END_YEAR         = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   END_MONTH        = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   END_DAY          = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   END_HOUR         = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.064 ---   END_MINUTE       = 0
+2024-08-03 07:04:08.064 ---                    = 0
+2024-08-03 07:04:08.065 ---   END_SECOND       = 0
+2024-08-03 07:04:08.065 ---                    = 0
+2024-08-03 07:04:08.065 ---   START_DATE       = 1960-01-01_00:00:00
+2024-08-03 07:04:08.065 ---                    = 1960-01-01_00:00:00
+2024-08-03 07:04:08.065 ---   END_DATE         = 1960-01-05_00:00:00
+2024-08-03 07:04:08.065 ---                    = 1960-01-05_00:00:00
+2024-08-03 07:04:08.065 ---   INTERVAL_SECONDS = 10800
+2024-08-03 07:04:08.065 ---   IO_FORM_GEOGRID  = 2
+2024-08-03 07:04:08.065 ---   OPT_OUTPUT_FROM_GEOGRID_PATH = ./
+2024-08-03 07:04:08.065 ---   SUBGRID_RATIO_X  = 1
+2024-08-03 07:04:08.065 ---                    = 1
+2024-08-03 07:04:08.065 ---   SUBGRID_RATIO_Y  = 1
+2024-08-03 07:04:08.065 ---                    = 1
+2024-08-03 07:04:08.065 ---   DEBUG_LEVEL      = 0
+2024-08-03 07:04:08.065 ---   ACTIVE_GRID      = .TRUE.
+2024-08-03 07:04:08.065 ---                    = .TRUE.
+2024-08-03 07:04:08.065 ---   NOCOLONS         = .FALSE.
+2024-08-03 07:04:08.065 --- /
+2024-08-03 07:04:08.065 --- &GEOGRID
+2024-08-03 07:04:08.065 ---   PARENT_ID         = 1
+2024-08-03 07:04:08.065 ---                     = 1
+2024-08-03 07:04:08.065 ---   PARENT_GRID_RATIO = 1
+2024-08-03 07:04:08.065 ---                     = 3
+2024-08-03 07:04:08.065 ---   I_PARENT_START    = 1
+2024-08-03 07:04:08.065 ---                     = 41
+2024-08-03 07:04:08.065 ---   J_PARENT_START    = 1
+2024-08-03 07:04:08.065 ---                     = 51
+2024-08-03 07:04:08.065 ---   S_WE              = 1
+2024-08-03 07:04:08.065 ---                     = 1
+2024-08-03 07:04:08.065 ---   E_WE              = 149
+2024-08-03 07:04:08.066 ---                     = 202
+2024-08-03 07:04:08.066 ---   S_SN              = 1
+2024-08-03 07:04:08.066 ---                     = 1
+2024-08-03 07:04:08.066 ---   E_SN              = 145
+2024-08-03 07:04:08.066 ---                     = 172
+2024-08-03 07:04:08.066 ---   GEOG_DATA_RES     = default
+2024-08-03 07:04:08.066 ---                     = default
+2024-08-03 07:04:08.066 ---   DX                = 30000.000000
+2024-08-03 07:04:08.066 ---   DY                = 30000.000000
+2024-08-03 07:04:08.066 ---   MAP_PROJ          = lambert
+2024-08-03 07:04:08.066 ---   POLE_LAT          = 90.000000
+2024-08-03 07:04:08.066 ---   POLE_LON          = 0.000000
+2024-08-03 07:04:08.066 ---   REF_LAT           = 40.000000
+2024-08-03 07:04:08.066 ---   REF_LON           = 85.000000
+2024-08-03 07:04:08.066 ---   REF_X             = 100000002004087734272.000000
+2024-08-03 07:04:08.066 ---   REF_Y             = 100000002004087734272.000000
+2024-08-03 07:04:08.066 ---   TRUELAT1          = 40.000000
+2024-08-03 07:04:08.066 ---   TRUELAT2          = 40.000000
+2024-08-03 07:04:08.066 ---   STAND_LON         = 85.000000
+2024-08-03 07:04:08.066 ---   GEOG_DATA_PATH    = /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/
+2024-08-03 07:04:08.066 ---   OPT_GEOGRID_TBL_PATH = ./
+2024-08-03 07:04:08.066 --- /
+2024-08-03 07:04:08.097 --- Processing domain 1 of 2
+2024-08-03 07:04:08.097 --- INFORM: Using default interpolator sequence for HGT_M.
+2024-08-03 07:04:08.097 --- INFORM: Using default data source for HGT_M.
+2024-08-03 07:04:08.106 --- INFORM: Using default interpolator sequence for LANDUSEF.
+2024-08-03 07:04:08.106 --- INFORM: Using default data source for LANDUSEF.
+2024-08-03 07:04:08.126 --- INFORM: Using default interpolator sequence for SOILTEMP.
+2024-08-03 07:04:08.126 --- INFORM: Using default data source for SOILTEMP.
+2024-08-03 07:04:08.138 --- INFORM: Using default interpolator sequence for SOILCTOP.
+2024-08-03 07:04:08.138 --- INFORM: Using default data source for SOILCTOP.
+2024-08-03 07:04:08.156 --- INFORM: Using default interpolator sequence for SOILCBOT.
+2024-08-03 07:04:08.157 --- INFORM: Using default data source for SOILCBOT.
+2024-08-03 07:04:08.176 --- INFORM: Using default interpolator sequence for ALBEDO12M.
+2024-08-03 07:04:08.176 --- INFORM: Using default data source for ALBEDO12M.
+2024-08-03 07:04:08.193 --- INFORM: Using default interpolator sequence for GREENFRAC.
+2024-08-03 07:04:08.193 --- INFORM: Using default data source for GREENFRAC.
+2024-08-03 07:04:08.211 --- INFORM: Using default interpolator sequence for LAI12M.
+2024-08-03 07:04:08.211 --- INFORM: Using default data source for LAI12M.
+2024-08-03 07:04:08.228 --- INFORM: Using default interpolator sequence for SNOALB.
+2024-08-03 07:04:08.228 --- INFORM: Using default data source for SNOALB.
+2024-08-03 07:04:08.246 --- INFORM: Using default interpolator sequence for CON.
+2024-08-03 07:04:08.246 --- INFORM: Using default data source for CON.
+2024-08-03 07:04:08.259 --- INFORM: Using default interpolator sequence for VAR.
+2024-08-03 07:04:08.259 --- INFORM: Using default data source for VAR.
+2024-08-03 07:04:08.282 --- INFORM: Using default interpolator sequence for OA1.
+2024-08-03 07:04:08.282 --- INFORM: Using default data source for OA1.
+2024-08-03 07:04:08.307 --- INFORM: Using default interpolator sequence for OA2.
+2024-08-03 07:04:08.307 --- INFORM: Using default data source for OA2.
+2024-08-03 07:04:08.329 --- INFORM: Using default interpolator sequence for OA3.
+2024-08-03 07:04:08.329 --- INFORM: Using default data source for OA3.
+2024-08-03 07:04:08.344 --- INFORM: Using default interpolator sequence for OA4.
+2024-08-03 07:04:08.344 --- INFORM: Using default data source for OA4.
+2024-08-03 07:04:08.364 --- INFORM: Using default interpolator sequence for OL1.
+2024-08-03 07:04:08.364 --- INFORM: Using default data source for OL1.
+2024-08-03 07:04:08.389 --- INFORM: Using default interpolator sequence for OL2.
+2024-08-03 07:04:08.389 --- INFORM: Using default data source for OL2.
+2024-08-03 07:04:08.411 --- INFORM: Using default interpolator sequence for OL3.
+2024-08-03 07:04:08.412 --- INFORM: Using default data source for OL3.
+2024-08-03 07:04:08.426 --- INFORM: Using default interpolator sequence for OL4.
+2024-08-03 07:04:08.426 --- INFORM: Using default data source for OL4.
+2024-08-03 07:04:08.449 --- INFORM: Using default interpolator sequence for VAR_SSO.
+2024-08-03 07:04:08.449 --- INFORM: Using default data source for VAR_SSO.
+2024-08-03 07:04:08.463 --- INFORM: Using default interpolator sequence for LAKE_DEPTH.
+2024-08-03 07:04:08.463 --- INFORM: Using default data source for LAKE_DEPTH.
+2024-08-03 07:04:08.463 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/lake_depth/index for field LAKE_DEPTH
+2024-08-03 07:04:08.463 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.463 --- INFORM: Using default interpolator sequence for URB_PARAM.
+2024-08-03 07:04:08.463 --- INFORM: Using default data source for URB_PARAM.
+2024-08-03 07:04:08.463 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/NUDAPT44_1km/index for field URB_PARAM
+2024-08-03 07:04:08.463 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.463 --- INFORM: Using default interpolator sequence for FRC_URB2D.
+2024-08-03 07:04:08.463 --- INFORM: Using default data source for FRC_URB2D.
+2024-08-03 07:04:08.463 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/urbfrac_nlcd2011/index for field FRC_URB2D
+2024-08-03 07:04:08.463 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.463 --- INFORM: Using default interpolator sequence for IMPERV.
+2024-08-03 07:04:08.463 --- INFORM: Using default data source for IMPERV.
+2024-08-03 07:04:08.463 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_imp_ll_9s/index for field IMPERV
+2024-08-03 07:04:08.464 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.464 --- INFORM: Using default interpolator sequence for CANFRA.
+2024-08-03 07:04:08.464 --- INFORM: Using default data source for CANFRA.
+2024-08-03 07:04:08.464 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_can_ll_9s/index for field CANFRA
+2024-08-03 07:04:08.464 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.464 --- INFORM: Using default interpolator sequence for EROD.
+2024-08-03 07:04:08.464 --- INFORM: Using default data source for EROD.
+2024-08-03 07:04:08.464 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/erod/index for field EROD
+2024-08-03 07:04:08.464 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.464 --- INFORM: Using default interpolator sequence for CLAYFRAC.
+2024-08-03 07:04:08.464 --- INFORM: Using default data source for CLAYFRAC.
+2024-08-03 07:04:08.464 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/clayfrac_5m/index for field CLAYFRAC
+2024-08-03 07:04:08.464 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.464 --- INFORM: Using default interpolator sequence for SANDFRAC.
+2024-08-03 07:04:08.464 --- INFORM: Using default data source for SANDFRAC.
+2024-08-03 07:04:08.464 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/sandfrac_5m/index for field SANDFRAC
+2024-08-03 07:04:08.464 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.464 --- INFORM: Using default interpolator sequence for IRRIGATION.
+2024-08-03 07:04:08.465 --- INFORM: Using default data source for IRRIGATION.
+2024-08-03 07:04:08.465 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/irrigation/fao/index for field IRRIGATION
+2024-08-03 07:04:08.465 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.465 --- INFORM: Using default interpolator sequence for CONLS.
+2024-08-03 07:04:08.465 --- INFORM: Using default data source for CONLS.
+2024-08-03 07:04:08.465 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conls/index for field CONLS
+2024-08-03 07:04:08.465 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.465 --- INFORM: Using default interpolator sequence for VARLS.
+2024-08-03 07:04:08.465 --- INFORM: Using default data source for VARLS.
+2024-08-03 07:04:08.465 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varls/index for field VARLS
+2024-08-03 07:04:08.465 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.465 --- INFORM: Using default interpolator sequence for OA1LS.
+2024-08-03 07:04:08.465 --- INFORM: Using default data source for OA1LS.
+2024-08-03 07:04:08.465 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ls/index for field OA1LS
+2024-08-03 07:04:08.465 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.465 --- INFORM: Using default interpolator sequence for OA2LS.
+2024-08-03 07:04:08.465 --- INFORM: Using default data source for OA2LS.
+2024-08-03 07:04:08.466 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ls/index for field OA2LS
+2024-08-03 07:04:08.466 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.466 --- INFORM: Using default interpolator sequence for OA3LS.
+2024-08-03 07:04:08.466 --- INFORM: Using default data source for OA3LS.
+2024-08-03 07:04:08.466 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ls/index for field OA3LS
+2024-08-03 07:04:08.466 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.466 --- INFORM: Using default interpolator sequence for OA4LS.
+2024-08-03 07:04:08.466 --- INFORM: Using default data source for OA4LS.
+2024-08-03 07:04:08.466 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ls/index for field OA4LS
+2024-08-03 07:04:08.466 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.466 --- INFORM: Using default interpolator sequence for OL1LS.
+2024-08-03 07:04:08.466 --- INFORM: Using default data source for OL1LS.
+2024-08-03 07:04:08.466 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ls/index for field OL1LS
+2024-08-03 07:04:08.466 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.466 --- INFORM: Using default interpolator sequence for OL2LS.
+2024-08-03 07:04:08.466 --- INFORM: Using default data source for OL2LS.
+2024-08-03 07:04:08.466 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ls/index for field OL2LS
+2024-08-03 07:04:08.467 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.467 --- INFORM: Using default interpolator sequence for OL3LS.
+2024-08-03 07:04:08.467 --- INFORM: Using default data source for OL3LS.
+2024-08-03 07:04:08.467 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ls/index for field OL3LS
+2024-08-03 07:04:08.467 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.467 --- INFORM: Using default interpolator sequence for OL4LS.
+2024-08-03 07:04:08.467 --- INFORM: Using default data source for OL4LS.
+2024-08-03 07:04:08.467 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ls/index for field OL4LS
+2024-08-03 07:04:08.467 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.467 --- INFORM: Using default interpolator sequence for CONSS.
+2024-08-03 07:04:08.467 --- INFORM: Using default data source for CONSS.
+2024-08-03 07:04:08.467 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conss/index for field CONSS
+2024-08-03 07:04:08.467 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.467 --- INFORM: Using default interpolator sequence for VARSS.
+2024-08-03 07:04:08.467 --- INFORM: Using default data source for VARSS.
+2024-08-03 07:04:08.467 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varss/index for field VARSS
+2024-08-03 07:04:08.467 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.468 --- INFORM: Using default interpolator sequence for OA1SS.
+2024-08-03 07:04:08.468 --- INFORM: Using default data source for OA1SS.
+2024-08-03 07:04:08.468 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ss/index for field OA1SS
+2024-08-03 07:04:08.468 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.468 --- INFORM: Using default interpolator sequence for OA2SS.
+2024-08-03 07:04:08.468 --- INFORM: Using default data source for OA2SS.
+2024-08-03 07:04:08.468 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ss/index for field OA2SS
+2024-08-03 07:04:08.468 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.468 --- INFORM: Using default interpolator sequence for OA3SS.
+2024-08-03 07:04:08.468 --- INFORM: Using default data source for OA3SS.
+2024-08-03 07:04:08.468 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ss/index for field OA3SS
+2024-08-03 07:04:08.468 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.468 --- INFORM: Using default interpolator sequence for OA4SS.
+2024-08-03 07:04:08.468 --- INFORM: Using default data source for OA4SS.
+2024-08-03 07:04:08.468 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ss/index for field OA4SS
+2024-08-03 07:04:08.468 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.468 --- INFORM: Using default interpolator sequence for OL1SS.
+2024-08-03 07:04:08.469 --- INFORM: Using default data source for OL1SS.
+2024-08-03 07:04:08.469 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ss/index for field OL1SS
+2024-08-03 07:04:08.469 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.469 --- INFORM: Using default interpolator sequence for OL2SS.
+2024-08-03 07:04:08.469 --- INFORM: Using default data source for OL2SS.
+2024-08-03 07:04:08.469 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ss/index for field OL2SS
+2024-08-03 07:04:08.469 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.469 --- INFORM: Using default interpolator sequence for OL3SS.
+2024-08-03 07:04:08.469 --- INFORM: Using default data source for OL3SS.
+2024-08-03 07:04:08.469 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ss/index for field OL3SS
+2024-08-03 07:04:08.469 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.469 --- INFORM: Using default interpolator sequence for OL4SS.
+2024-08-03 07:04:08.469 --- INFORM: Using default data source for OL4SS.
+2024-08-03 07:04:08.469 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ss/index for field OL4SS
+2024-08-03 07:04:08.469 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.469 --- INFORM: Using default interpolator sequence for BATHYMETRY.
+2024-08-03 07:04:08.469 --- INFORM: Using default data source for BATHYMETRY.
+2024-08-03 07:04:08.470 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/topobath_30s/index for field BATHYMETRY
+2024-08-03 07:04:08.470 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:08.558 --- Processing field 1 of 23 (LANDUSEF)
+2024-08-03 07:04:11.764 --- Processing field 2 of 23 (LU_INDEX)
+2024-08-03 07:04:11.767 --- Processing field 3 of 23 (HGT_M)
+2024-08-03 07:04:15.120 --- Processing field 4 of 23 (SOILTEMP)
+2024-08-03 07:04:15.154 --- Processing field 5 of 23 (SOILCTOP)
+2024-08-03 07:04:18.409 --- Processing field 6 of 23 (SCT_DOM)
+2024-08-03 07:04:18.411 --- Processing field 7 of 23 (SOILCBOT)
+2024-08-03 07:04:21.647 --- Processing field 8 of 23 (SCB_DOM)
+2024-08-03 07:04:21.649 --- Processing field 9 of 23 (ALBEDO12M)
+2024-08-03 07:04:22.192 --- Processing field 10 of 23 (GREENFRAC)
+2024-08-03 07:04:28.929 --- Processing field 11 of 23 (LAI12M)
+2024-08-03 07:04:29.275 --- Processing field 12 of 23 (SNOALB)
+2024-08-03 07:04:29.382 --- Processing field 13 of 23 (CON)
+2024-08-03 07:04:29.420 --- Processing field 14 of 23 (VAR)
+2024-08-03 07:04:29.455 --- Processing field 15 of 23 (OA1)
+2024-08-03 07:04:29.500 --- Processing field 16 of 23 (OA2)
+2024-08-03 07:04:29.543 --- Processing field 17 of 23 (OA3)
+2024-08-03 07:04:29.581 --- Processing field 18 of 23 (OA4)
+2024-08-03 07:04:29.621 --- Processing field 19 of 23 (OL1)
+2024-08-03 07:04:29.657 --- Processing field 20 of 23 (OL2)
+2024-08-03 07:04:29.692 --- Processing field 21 of 23 (OL3)
+2024-08-03 07:04:29.732 --- Processing field 22 of 23 (OL4)
+2024-08-03 07:04:29.767 --- Processing field 23 of 23 (VAR_SSO)
+2024-08-03 07:04:30.061 --- Optional fields not processed by geogrid:
+2024-08-03 07:04:30.061 ---     LAKE_DEPTH (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/lake_depth/')
+2024-08-03 07:04:30.062 ---     URB_PARAM (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/NUDAPT44_1km/')
+2024-08-03 07:04:30.062 ---     FRC_URB2D (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/urbfrac_nlcd2011/')
+2024-08-03 07:04:30.062 ---     IMPERV (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_imp_ll_9s/')
+2024-08-03 07:04:30.062 ---     CANFRA (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_can_ll_9s/')
+2024-08-03 07:04:30.062 ---     EROD (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/erod/')
+2024-08-03 07:04:30.062 ---     CLAYFRAC (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/clayfrac_5m/')
+2024-08-03 07:04:30.063 ---     SANDFRAC (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/sandfrac_5m/')
+2024-08-03 07:04:30.063 ---     IRRIGATION (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/irrigation/fao/')
+2024-08-03 07:04:30.063 ---     CONLS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conls/')
+2024-08-03 07:04:30.063 ---     VARLS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varls/')
+2024-08-03 07:04:30.063 ---     OA1LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ls/')
+2024-08-03 07:04:30.063 ---     OA2LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ls/')
+2024-08-03 07:04:30.064 ---     OA3LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ls/')
+2024-08-03 07:04:30.064 ---     OA4LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ls/')
+2024-08-03 07:04:30.064 ---     OL1LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ls/')
+2024-08-03 07:04:30.064 ---     OL2LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ls/')
+2024-08-03 07:04:30.064 ---     OL3LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ls/')
+2024-08-03 07:04:30.065 ---     OL4LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ls/')
+2024-08-03 07:04:30.065 ---     CONSS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conss/')
+2024-08-03 07:04:30.065 ---     VARSS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varss/')
+2024-08-03 07:04:30.065 ---     OA1SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ss/')
+2024-08-03 07:04:30.065 ---     OA2SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ss/')
+2024-08-03 07:04:30.065 ---     OA3SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ss/')
+2024-08-03 07:04:30.066 ---     OA4SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ss/')
+2024-08-03 07:04:30.066 ---     OL1SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ss/')
+2024-08-03 07:04:30.066 ---     OL2SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ss/')
+2024-08-03 07:04:30.066 ---     OL3SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ss/')
+2024-08-03 07:04:30.066 ---     OL4SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ss/')
+2024-08-03 07:04:30.066 ---     BATHYMETRY (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/topobath_30s/')
+2024-08-03 07:04:30.067 --- Processing domain 2 of 2
+2024-08-03 07:04:30.067 --- INFORM: Using default interpolator sequence for HGT_M.
+2024-08-03 07:04:30.067 --- INFORM: Using default data source for HGT_M.
+2024-08-03 07:04:30.067 --- INFORM: Using default interpolator sequence for LANDUSEF.
+2024-08-03 07:04:30.067 --- INFORM: Using default data source for LANDUSEF.
+2024-08-03 07:04:30.067 --- INFORM: Using default interpolator sequence for SOILTEMP.
+2024-08-03 07:04:30.067 --- INFORM: Using default data source for SOILTEMP.
+2024-08-03 07:04:30.067 --- INFORM: Using default interpolator sequence for SOILCTOP.
+2024-08-03 07:04:30.067 --- INFORM: Using default data source for SOILCTOP.
+2024-08-03 07:04:30.068 --- INFORM: Using default interpolator sequence for SOILCBOT.
+2024-08-03 07:04:30.068 --- INFORM: Using default data source for SOILCBOT.
+2024-08-03 07:04:30.068 --- INFORM: Using default interpolator sequence for ALBEDO12M.
+2024-08-03 07:04:30.068 --- INFORM: Using default data source for ALBEDO12M.
+2024-08-03 07:04:30.068 --- INFORM: Using default interpolator sequence for GREENFRAC.
+2024-08-03 07:04:30.068 --- INFORM: Using default data source for GREENFRAC.
+2024-08-03 07:04:30.068 --- INFORM: Using default interpolator sequence for LAI12M.
+2024-08-03 07:04:30.068 --- INFORM: Using default data source for LAI12M.
+2024-08-03 07:04:30.068 --- INFORM: Using default interpolator sequence for SNOALB.
+2024-08-03 07:04:30.068 --- INFORM: Using default data source for SNOALB.
+2024-08-03 07:04:30.069 --- INFORM: Using default interpolator sequence for CON.
+2024-08-03 07:04:30.069 --- INFORM: Using default data source for CON.
+2024-08-03 07:04:30.069 --- INFORM: Using default interpolator sequence for VAR.
+2024-08-03 07:04:30.069 --- INFORM: Using default data source for VAR.
+2024-08-03 07:04:30.069 --- INFORM: Using default interpolator sequence for OA1.
+2024-08-03 07:04:30.069 --- INFORM: Using default data source for OA1.
+2024-08-03 07:04:30.069 --- INFORM: Using default interpolator sequence for OA2.
+2024-08-03 07:04:30.069 --- INFORM: Using default data source for OA2.
+2024-08-03 07:04:30.069 --- INFORM: Using default interpolator sequence for OA3.
+2024-08-03 07:04:30.069 --- INFORM: Using default data source for OA3.
+2024-08-03 07:04:30.070 --- INFORM: Using default interpolator sequence for OA4.
+2024-08-03 07:04:30.070 --- INFORM: Using default data source for OA4.
+2024-08-03 07:04:30.070 --- INFORM: Using default interpolator sequence for OL1.
+2024-08-03 07:04:30.070 --- INFORM: Using default data source for OL1.
+2024-08-03 07:04:30.070 --- INFORM: Using default interpolator sequence for OL2.
+2024-08-03 07:04:30.070 --- INFORM: Using default data source for OL2.
+2024-08-03 07:04:30.070 --- INFORM: Using default interpolator sequence for OL3.
+2024-08-03 07:04:30.070 --- INFORM: Using default data source for OL3.
+2024-08-03 07:04:30.070 --- INFORM: Using default interpolator sequence for OL4.
+2024-08-03 07:04:30.070 --- INFORM: Using default data source for OL4.
+2024-08-03 07:04:30.071 --- INFORM: Using default interpolator sequence for VAR_SSO.
+2024-08-03 07:04:30.071 --- INFORM: Using default data source for VAR_SSO.
+2024-08-03 07:04:30.071 --- INFORM: Using default interpolator sequence for LAKE_DEPTH.
+2024-08-03 07:04:30.071 --- INFORM: Using default data source for LAKE_DEPTH.
+2024-08-03 07:04:30.071 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/lake_depth/index for field LAKE_DEPTH
+2024-08-03 07:04:30.071 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.071 --- INFORM: Using default interpolator sequence for URB_PARAM.
+2024-08-03 07:04:30.071 --- INFORM: Using default data source for URB_PARAM.
+2024-08-03 07:04:30.071 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/NUDAPT44_1km/index for field URB_PARAM
+2024-08-03 07:04:30.071 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.071 --- INFORM: Using default interpolator sequence for FRC_URB2D.
+2024-08-03 07:04:30.071 --- INFORM: Using default data source for FRC_URB2D.
+2024-08-03 07:04:30.071 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/urbfrac_nlcd2011/index for field FRC_URB2D
+2024-08-03 07:04:30.071 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.071 --- INFORM: Using default interpolator sequence for IMPERV.
+2024-08-03 07:04:30.071 --- INFORM: Using default data source for IMPERV.
+2024-08-03 07:04:30.072 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_imp_ll_9s/index for field IMPERV
+2024-08-03 07:04:30.072 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.072 --- INFORM: Using default interpolator sequence for CANFRA.
+2024-08-03 07:04:30.072 --- INFORM: Using default data source for CANFRA.
+2024-08-03 07:04:30.072 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_can_ll_9s/index for field CANFRA
+2024-08-03 07:04:30.072 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.072 --- INFORM: Using default interpolator sequence for EROD.
+2024-08-03 07:04:30.072 --- INFORM: Using default data source for EROD.
+2024-08-03 07:04:30.072 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/erod/index for field EROD
+2024-08-03 07:04:30.072 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.072 --- INFORM: Using default interpolator sequence for CLAYFRAC.
+2024-08-03 07:04:30.072 --- INFORM: Using default data source for CLAYFRAC.
+2024-08-03 07:04:30.072 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/clayfrac_5m/index for field CLAYFRAC
+2024-08-03 07:04:30.072 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.072 --- INFORM: Using default interpolator sequence for SANDFRAC.
+2024-08-03 07:04:30.072 --- INFORM: Using default data source for SANDFRAC.
+2024-08-03 07:04:30.072 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/sandfrac_5m/index for field SANDFRAC
+2024-08-03 07:04:30.072 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.072 --- INFORM: Using default interpolator sequence for IRRIGATION.
+2024-08-03 07:04:30.073 --- INFORM: Using default data source for IRRIGATION.
+2024-08-03 07:04:30.073 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/irrigation/fao/index for field IRRIGATION
+2024-08-03 07:04:30.073 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.073 --- INFORM: Using default interpolator sequence for CONLS.
+2024-08-03 07:04:30.073 --- INFORM: Using default data source for CONLS.
+2024-08-03 07:04:30.073 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conls/index for field CONLS
+2024-08-03 07:04:30.073 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.073 --- INFORM: Using default interpolator sequence for VARLS.
+2024-08-03 07:04:30.073 --- INFORM: Using default data source for VARLS.
+2024-08-03 07:04:30.073 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varls/index for field VARLS
+2024-08-03 07:04:30.073 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.073 --- INFORM: Using default interpolator sequence for OA1LS.
+2024-08-03 07:04:30.073 --- INFORM: Using default data source for OA1LS.
+2024-08-03 07:04:30.073 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ls/index for field OA1LS
+2024-08-03 07:04:30.073 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.073 --- INFORM: Using default interpolator sequence for OA2LS.
+2024-08-03 07:04:30.073 --- INFORM: Using default data source for OA2LS.
+2024-08-03 07:04:30.073 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ls/index for field OA2LS
+2024-08-03 07:04:30.074 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.074 --- INFORM: Using default interpolator sequence for OA3LS.
+2024-08-03 07:04:30.074 --- INFORM: Using default data source for OA3LS.
+2024-08-03 07:04:30.074 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ls/index for field OA3LS
+2024-08-03 07:04:30.074 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.074 --- INFORM: Using default interpolator sequence for OA4LS.
+2024-08-03 07:04:30.074 --- INFORM: Using default data source for OA4LS.
+2024-08-03 07:04:30.074 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ls/index for field OA4LS
+2024-08-03 07:04:30.074 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.074 --- INFORM: Using default interpolator sequence for OL1LS.
+2024-08-03 07:04:30.074 --- INFORM: Using default data source for OL1LS.
+2024-08-03 07:04:30.074 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ls/index for field OL1LS
+2024-08-03 07:04:30.074 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.074 --- INFORM: Using default interpolator sequence for OL2LS.
+2024-08-03 07:04:30.074 --- INFORM: Using default data source for OL2LS.
+2024-08-03 07:04:30.074 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ls/index for field OL2LS
+2024-08-03 07:04:30.074 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.074 --- INFORM: Using default interpolator sequence for OL3LS.
+2024-08-03 07:04:30.074 --- INFORM: Using default data source for OL3LS.
+2024-08-03 07:04:30.075 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ls/index for field OL3LS
+2024-08-03 07:04:30.075 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.075 --- INFORM: Using default interpolator sequence for OL4LS.
+2024-08-03 07:04:30.075 --- INFORM: Using default data source for OL4LS.
+2024-08-03 07:04:30.075 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ls/index for field OL4LS
+2024-08-03 07:04:30.075 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.075 --- INFORM: Using default interpolator sequence for CONSS.
+2024-08-03 07:04:30.075 --- INFORM: Using default data source for CONSS.
+2024-08-03 07:04:30.075 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conss/index for field CONSS
+2024-08-03 07:04:30.075 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.075 --- INFORM: Using default interpolator sequence for VARSS.
+2024-08-03 07:04:30.075 --- INFORM: Using default data source for VARSS.
+2024-08-03 07:04:30.075 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varss/index for field VARSS
+2024-08-03 07:04:30.075 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.075 --- INFORM: Using default interpolator sequence for OA1SS.
+2024-08-03 07:04:30.075 --- INFORM: Using default data source for OA1SS.
+2024-08-03 07:04:30.075 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ss/index for field OA1SS
+2024-08-03 07:04:30.075 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.075 --- INFORM: Using default interpolator sequence for OA2SS.
+2024-08-03 07:04:30.076 --- INFORM: Using default data source for OA2SS.
+2024-08-03 07:04:30.076 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ss/index for field OA2SS
+2024-08-03 07:04:30.076 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.076 --- INFORM: Using default interpolator sequence for OA3SS.
+2024-08-03 07:04:30.076 --- INFORM: Using default data source for OA3SS.
+2024-08-03 07:04:30.076 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ss/index for field OA3SS
+2024-08-03 07:04:30.076 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.076 --- INFORM: Using default interpolator sequence for OA4SS.
+2024-08-03 07:04:30.076 --- INFORM: Using default data source for OA4SS.
+2024-08-03 07:04:30.076 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ss/index for field OA4SS
+2024-08-03 07:04:30.076 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.076 --- INFORM: Using default interpolator sequence for OL1SS.
+2024-08-03 07:04:30.076 --- INFORM: Using default data source for OL1SS.
+2024-08-03 07:04:30.076 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ss/index for field OL1SS
+2024-08-03 07:04:30.076 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.076 --- INFORM: Using default interpolator sequence for OL2SS.
+2024-08-03 07:04:30.076 --- INFORM: Using default data source for OL2SS.
+2024-08-03 07:04:30.076 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ss/index for field OL2SS
+2024-08-03 07:04:30.077 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.077 --- INFORM: Using default interpolator sequence for OL3SS.
+2024-08-03 07:04:30.077 --- INFORM: Using default data source for OL3SS.
+2024-08-03 07:04:30.077 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ss/index for field OL3SS
+2024-08-03 07:04:30.077 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.077 --- INFORM: Using default interpolator sequence for OL4SS.
+2024-08-03 07:04:30.077 --- INFORM: Using default data source for OL4SS.
+2024-08-03 07:04:30.077 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ss/index for field OL4SS
+2024-08-03 07:04:30.077 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.077 --- INFORM: Using default interpolator sequence for BATHYMETRY.
+2024-08-03 07:04:30.077 --- INFORM: Using default data source for BATHYMETRY.
+2024-08-03 07:04:30.077 --- INFORM: Could not read 'index' file /public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/topobath_30s/index for field BATHYMETRY
+2024-08-03 07:04:30.077 --- INFORM: This field is optional and will not be processed.
+2024-08-03 07:04:30.175 --- Processing field 1 of 23 (LANDUSEF)
+2024-08-03 07:04:30.857 --- Processing field 2 of 23 (LU_INDEX)
+2024-08-03 07:04:30.862 --- Processing field 3 of 23 (HGT_M)
+2024-08-03 07:04:31.548 --- Processing field 4 of 23 (SOILTEMP)
+2024-08-03 07:04:31.561 --- Processing field 5 of 23 (SOILCTOP)
+2024-08-03 07:04:32.229 --- Processing field 6 of 23 (SCT_DOM)
+2024-08-03 07:04:32.232 --- Processing field 7 of 23 (SOILCBOT)
+2024-08-03 07:04:32.894 --- Processing field 8 of 23 (SCB_DOM)
+2024-08-03 07:04:32.896 --- Processing field 9 of 23 (ALBEDO12M)
+2024-08-03 07:04:33.032 --- Processing field 10 of 23 (GREENFRAC)
+2024-08-03 07:04:34.260 --- Processing field 11 of 23 (LAI12M)
+2024-08-03 07:04:34.321 --- Processing field 12 of 23 (SNOALB)
+2024-08-03 07:04:34.333 --- Processing field 13 of 23 (CON)
+2024-08-03 07:04:34.346 --- Processing field 14 of 23 (VAR)
+2024-08-03 07:04:34.359 --- Processing field 15 of 23 (OA1)
+2024-08-03 07:04:34.372 --- Processing field 16 of 23 (OA2)
+2024-08-03 07:04:34.386 --- Processing field 17 of 23 (OA3)
+2024-08-03 07:04:34.399 --- Processing field 18 of 23 (OA4)
+2024-08-03 07:04:34.412 --- Processing field 19 of 23 (OL1)
+2024-08-03 07:04:34.424 --- Processing field 20 of 23 (OL2)
+2024-08-03 07:04:34.435 --- Processing field 21 of 23 (OL3)
+2024-08-03 07:04:34.446 --- Processing field 22 of 23 (OL4)
+2024-08-03 07:04:34.458 --- Processing field 23 of 23 (VAR_SSO)
+2024-08-03 07:04:34.473 --- Optional fields not processed by geogrid:
+2024-08-03 07:04:34.473 ---     LAKE_DEPTH (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/lake_depth/')
+2024-08-03 07:04:34.473 ---     URB_PARAM (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/NUDAPT44_1km/')
+2024-08-03 07:04:34.473 ---     FRC_URB2D (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/urbfrac_nlcd2011/')
+2024-08-03 07:04:34.473 ---     IMPERV (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_imp_ll_9s/')
+2024-08-03 07:04:34.474 ---     CANFRA (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/nlcd2011_can_ll_9s/')
+2024-08-03 07:04:34.474 ---     EROD (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/erod/')
+2024-08-03 07:04:34.474 ---     CLAYFRAC (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/clayfrac_5m/')
+2024-08-03 07:04:34.474 ---     SANDFRAC (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/sandfrac_5m/')
+2024-08-03 07:04:34.474 ---     IRRIGATION (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/irrigation/fao/')
+2024-08-03 07:04:34.475 ---     CONLS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conls/')
+2024-08-03 07:04:34.475 ---     VARLS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varls/')
+2024-08-03 07:04:34.475 ---     OA1LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ls/')
+2024-08-03 07:04:34.475 ---     OA2LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ls/')
+2024-08-03 07:04:34.475 ---     OA3LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ls/')
+2024-08-03 07:04:34.475 ---     OA4LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ls/')
+2024-08-03 07:04:34.476 ---     OL1LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ls/')
+2024-08-03 07:04:34.476 ---     OL2LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ls/')
+2024-08-03 07:04:34.476 ---     OL3LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ls/')
+2024-08-03 07:04:34.476 ---     OL4LS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ls/')
+2024-08-03 07:04:34.476 ---     CONSS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/conss/')
+2024-08-03 07:04:34.476 ---     VARSS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/varss/')
+2024-08-03 07:04:34.477 ---     OA1SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa1ss/')
+2024-08-03 07:04:34.477 ---     OA2SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa2ss/')
+2024-08-03 07:04:34.477 ---     OA3SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa3ss/')
+2024-08-03 07:04:34.477 ---     OA4SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/oa4ss/')
+2024-08-03 07:04:34.477 ---     OL1SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol1ss/')
+2024-08-03 07:04:34.477 ---     OL2SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol2ss/')
+2024-08-03 07:04:34.478 ---     OL3SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol3ss/')
+2024-08-03 07:04:34.478 ---     OL4SS (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/orogwd3_10m/ol4ss/')
+2024-08-03 07:04:34.478 ---     BATHYMETRY (priority=1, resolution='default', path='/public2/home/xuyang_haozhixin/XuYang/WRFV4/WPS_GEOG/topobath_30s/')
+2024-08-03 07:04:34.486 ---  *** Successful completion of program geogrid.exe ***
